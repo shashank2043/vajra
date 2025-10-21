@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vajra Development Test</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <nav
+      class="bg-[#002244E5] hidden md:flex flex-row items-center p-4 h-[15vh] fixed w-[100vw] top-0 z-50"
+    >
+      <aside class="basis-[50%] flex items-center justify-center">
+        <div class="h-[100%] flex">
+          <img class="h-[80%]" src="assets/logo.png" alt="" />
+        </div>
+      </aside>
+      <aside class="basis-[50%] flex flex-row justify-center gap-6 text-white">
+        <a href="" class="text-xl font-light">About Us</a>
+        <a href="" class="text-xl font-light">Our Projects</a>
+        <a href="" class="text-xl font-light">Blogs</a>
+        <a href="" class="text-xl font-light">Contact Us</a>
+      </aside>
+    </nav>
+    <nav class="md:hidden fixed w-full top-0 z-50">
+      <div class="flex items-center justify-between p-4 bg-[#002244E5]">
+        <img class="h-12" src="assets/logo.png" alt="Logo" />
+        <button id="menu-btn" class="text-white text-2xl">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden flex flex-col bg-[#002244E5] text-white text-lg p-4 space-y-3"
+      >
+        <a href="#">About Us</a>
+        <a href="#">Our Projects</a>
+        <a href="#">Blogs</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </nav>
+    <section class="h-[85vh] bg-[url('assets/hero-bg.png')] bg-cover text-white">
+      <div>
+        <p
+          class="text-6xl relative top-24 md:top-[150px] left-[50px] md:left-[100px] bg-gradient-to-r from-white via-[#7996B2] to-white bg-clip-text text-transparent inline "
+        >
+          Crafted with <br />You in Mind
+        </p>
+      </div>
+    </section>
+    <section class="absolute flex justify-center items-center w-full">
+      <div
+        class="flex flex-col md:flex-row backdrop-blur-md bg-[#EEF9FF]/50  md:h-36 w-[80vw] items-center justify-around rounded-[40px] relative bottom-42 md:bottom-18 z-40 py-9 md:py-0"
+      >
+        <aside class="flex flex-col items-center justify-center">
+          <h2 class="text-5xl text-[#006596]">20+</h2>
+          <p class="text-[#006596] text-lg Inter">Years in the Industry</p>
+        </aside>
+        <aside class="flex flex-col items-center justify-center">
+          <h2 class="text-5xl text-[#006596]">3</h2>
+          <p class="text-[#006596] text-lg Inter">Projects Delivered</p>
+        </aside>
+        <aside class="flex flex-col items-center justify-center">
+          <h2 class="text-5xl text-[#006596]">500+</h2>
+          <p class="text-[#006596] text-lg Inter">Families Served</p>
+        </aside>
+        <aside class="flex flex-col items-center justify-center">
+          <h2 class="text-5xl text-[#006596]">100+</h2>
+          <p class="text-[#006596] text-lg Inter">Total Acres Built</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="w-full bg-gradient-to-b from-[#D9D9D9] to-white relative">
+      <div class="h-[15vh]"></div>
+      <div class="flex justify-center h-full w-full">
+        <div class="pt-52 md:pt-0">
+          <img src="assets/philosofy3.png" alt="" />
+        </div>
+      </div>
+
+    </section>
+    <section class="flex md:h-[40vh]">
+      <aside class="md:basis-[29%] basis-[10%]"></aside>
+      <aside class="basis-[80%] md:basis-[42%]">
+        <h2 class="text-3xl font-normal py-5 text-[#494949]">
+          For over 20 years, Vajra has been <br />
+          driven by a singular passion:
+        </h2>
+        <p class="Inter text-[#494949]">
+          to create spaces that are truly yours. We don’t simply follow
+          blueprints; we craft environments that are shaped by your life, your
+          needs, and your dreams. Each project is an opportunity to build a home
+          that belongs to you - a place where comfort, connection, and community
+          flourish. We choose locations not just for proximity but for the
+          vibrancy they bring to your life. At Vajra, we don’t just promise a
+          house - we promise a home built around your aspirations.
+        </p>
+      </aside>
+      <aside class="basis-[10%] md:basis-[29%]"></aside>
+    </section>
+
+    <div class="relative w-full overflow-hidden rounded-lg h-screen">
+      <div id="carousel" class="flex transition-transform duration-500">
+        <!-- JS will inject slides here -->
+      </div>
+
+      <!-- Dots -->
+      <div
+        id="dots"
+        class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2"
+      >
+        <!-- JS will inject dots here -->
+      </div>
+    </div>
+    <div class="h-[100vh]"></div>
+    <section>
+  <div class="relative w-full">
+    <!-- Centered logo -->
+    <div class="absolute w-full flex justify-center pt-6 md:pt-14">
+      <img class="w-32 md:w-48 lg:w-56" src="assets/westcitylogo.png" alt="West City Logo" />
+    </div>
+
+    <!-- Background image -->
+    <img class="w-full h-[80vh] md:h-[100vh] object-cover" src="assets/ero.png" alt="Background" />
+
+    <!-- Overlay text -->
+    <div class="absolute flex w-full justify-center bottom-4 md:bottom-8 px-4 text-center">
+      <h1
+        class="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-semibold bg-gradient-to-b from-white to-white/20 bg-clip-text text-transparent leading-tight"
+      >
+        A New Era of Living is Coming
+      </h1>
+    </div>
+  </div>
+</section>
+
+   <section class="flex flex-col md:flex-row px-6 md:px-0">
+  <!-- Left side -->
+  <aside class="md:basis-1/2 flex items-center justify-center py-10 md:py-20 text-center md:text-left">
+    <p class="text-2xl sm:text-3xl md:text-4xl !font-[Inter] text-[#494949] leading-relaxed">
+      Something extraordinary is <br class="hidden md:block" />
+      unfolding. A place where <br class="hidden md:block" />
+      luxury meets lifestyle, where <br class="hidden md:block" />
+      community isn't just a word, <br class="hidden md:block" />
+      but a way of life.
+    </p>
+  </aside>
+
+  <!-- Right side -->
+  <aside class="md:basis-1/2 flex items-center justify-center pb-10 md:pb-0">
+    <button
+      id="openFormBtn"
+      class="bg-black text-white text-lg sm:text-xl md:text-2xl !font-[Inter] px-8 py-3 rounded-md shadow-md hover:bg-gray-800 transition"
+    >
+      FIND OUT MORE
+    </button>
+
+    <!-- Popup Form -->
+    <div
+      id="popupForm"
+      class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center hidden z-50 px-4"
+    >
+      <div class="bg-white p-6 rounded-xl w-full max-w-md relative shadow-lg">
+        <span
+          id="closeFormBtn"
+          class="absolute top-2 right-3 cursor-pointer text-2xl text-gray-600 hover:text-black"
+          >&times;</span
+        >
+        <h2 class="text-2xl font-semibold mb-4 text-center">Get in Touch</h2>
+        <form id="contactForm" class="space-y-3">
+          <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            class="border border-gray-300 p-2 w-full rounded focus:ring focus:ring-blue-300 outline-none"
+            required
+          />
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Your Phone"
+            class="border border-gray-300 p-2 w-full rounded focus:ring focus:ring-blue-300 outline-none"
+            required
+          />
+          <textarea
+            name="message"
+            placeholder="Your Message"
+            class="border border-gray-300 p-2 w-full rounded h-24 focus:ring focus:ring-blue-300 outline-none"
+            required
+          ></textarea>
+          <button
+            type="submit"
+            class="bg-blue-500 text-white px-4 py-2 rounded w-full hover:bg-blue-600 transition"
+          >
+            Submit
+          </button>
+        </form>
+      </div>
+    </div>
+  </aside>
+</section>
+
+
+
+    <!-- <section class="h-[100vh] relative">
+      <div class=" md:h-[100%] flex justify-center">
+        <img src="assets/buildings.png" alt="" />
+      </div>
+      <div
+        class="relative h-16 w-16 bg-[white] rounded-full left-[50%] bottom-[25%] md:bottom-[50%] md:left-[50%] flex items-center justify-center"
+      >
+        <img class="pl-2" src="assets/play.png" alt="" />
+      </div>
+    </section> -->
+    <section class="h-[100vh] flex justify-center items-center">
+      <div class="bg-contain bg-[url('./assets/buildings.png')] bg-no-repeat  w-full h-full bg-center flex justify-center items-center ">
+        <div class="h-16 w-16 bg-[white] rounded-full left-[50%] bottom-[25%] md:bottom-[50%] md:left-[50%] flex items-center justify-center">
+          <img class="pl-2" src="assets/play.png" alt="" />
+        </div>
+      </div>
+    </section>
+    <section class="pt-32">
+      <div class="flex items-center justify-center">
+        <p
+          class="bg-[#DEF4FF80] text-[#006596] px-8 py-2 !font-['Inter'] text-xl"
+        >
+          TESTIMONIAL
+        </p>
+      </div>
+      <div class="flex items-center justify-center text-3xl md:text-5xl py-6 md:py-3">
+        <h2>
+          Transforming Lives, <br />
+          One Home at a Time
+        </h2>
+      </div>
+      <div class="flex md:flex-row flex-col items-center justify-center md:gap-20">
+        <div
+          class="bg-[#EEF9FF] rounded-3xl px-7 py-20 my-8 flex flex-col gap-6"
+        >
+          <div><img src="assets/quotes.png" alt="" /></div>
+          <p class="!font-['Inter'] text-lg text-[#333931]">
+            Vajra has given us not just a home, <br />but a life. We’ve found
+            our heart here.
+          </p>
+          <h2 class="text-xl !font-['Inter'] font-bold">Nikhil & Shreya</h2>
+        </div>
+        <div
+          class="bg-[#EEF9FF] rounded-3xl px-7 py-20 my-8 flex flex-col gap-6"
+        >
+          <div><img src="assets/quotes.png" alt="" /></div>
+          <p class="!font-['Inter'] text-lg text-[#333931]">
+            It’s rare to feel truly connected to a <br />
+            space. Vajra makes it happen.
+          </p>
+          <h2 class="text-xl !font-['Inter'] font-bold">Ravi Mehta</h2>
+        </div>
+        <div
+          class="bg-[#EEF9FF] rounded-3xl px-7 py-20 my-8 flex flex-col gap-6"
+        >
+          <div><img src="assets/quotes.png" alt="" /></div>
+          <p class="!font-['Inter'] text-lg text-[#333931]">
+            Every inch of our home feels like it was <br />
+            made just for us. Thank you, Vajra.
+          </p>
+          <h2 class="text-xl !font-['Inter'] font-bold">Amritha Chandra</h2>
+        </div>
+      </div>
+    </section>
+   <footer>
+  <!-- Top Footer -->
+  <div class="bg-[#006596] flex flex-col items-center justify-center gap-4 md:gap-6 text-white px-4 md:px-0 py-8 md:py-10">
+    <!-- Logo -->
+    <div class="mt-4 md:mt-10">
+      <img src="assets/logo.png" alt="Vajra Logo" class="h-16 w-16 md:h-24 md:w-24 object-contain" />
+    </div>
+
+    <!-- Text & Contact -->
+    <p class="!font-['Inter'] text-base md:text-lg text-center">
+      Crafting spaces for every stage of your story.
+    </p>
+    <p class="!font-['Inter'] text-base md:text-lg text-center">
+      +91 XXXX XXX XXX
+    </p>
+
+    <!-- Social Icons -->
+    <div class="flex gap-4 md:gap-6 mt-2 mb-4 md:mb-7">
+      <img src="assets/fb.png" alt="Facebook" class="w-6 md:w-8 h-6 md:h-8 object-contain cursor-pointer" />
+      <img src="assets/ig.png" alt="Instagram" class="w-6 md:w-8 h-6 md:h-8 object-contain cursor-pointer" />
+      <img src="assets/yt.png" alt="YouTube" class="w-6 md:w-8 h-6 md:h-8 object-contain cursor-pointer" />
+    </div>
+  </div>
+
+  <!-- Bottom Footer -->
+  <div class="flex justify-center items-center bg-[#222222] text-white h-auto py-4 md:py-6 px-4">
+    <p class="!font-['Inter'] text-sm md:text-xl text-center">
+      © 2025 Copyright VAJRA | Designed by 8Views
+    </p>
+  </div>
+</footer>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
